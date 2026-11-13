@@ -171,6 +171,66 @@ span.highlight {
   overflow: hidden;
 }
 
+.pruning-placeholder {
+  width: 160px;
+  height: 120px;
+  position: relative;
+  border-radius: 8px;
+  background: #f4f7fb;
+  border: 1px solid #d8e1ec;
+  overflow: hidden;
+}
+
+.pruning-layer {
+  position: absolute;
+  left: 35px;
+  width: 90px;
+  height: 8px;
+  border-radius: 4px;
+  background: #1772d0;
+}
+
+.pruning-layer-1 { top: 20px; }
+.pruning-layer-2 { top: 34px; }
+.pruning-layer-3 { top: 48px; background: #cbd5e1; }
+.pruning-layer-4 { top: 62px; }
+
+.pruning-cut {
+  position: absolute;
+  left: 73px;
+  top: 43px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #f4f7fb;
+  border: 2px solid #b42318;
+}
+
+.pruning-cut::before,
+.pruning-cut::after {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 7px;
+  width: 14px;
+  height: 2px;
+  background: #b42318;
+}
+
+.pruning-cut::before { transform: rotate(45deg); }
+.pruning-cut::after { transform: rotate(-45deg); }
+
+.pruning-label {
+  position: absolute;
+  bottom: 16px;
+  width: 100%;
+  text-align: center;
+  color: #344054;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
 .trajectory-placeholder {
   width: 160px;
   height: 120px;
